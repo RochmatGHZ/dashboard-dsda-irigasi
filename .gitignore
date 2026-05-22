@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+# Excel sementara
+~$*.xlsx
+
+# Notebook
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# Sistem
+.DS_Store
+Thumbs.db
